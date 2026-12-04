@@ -53,6 +53,16 @@ if kirim:
     st.caption(f"Ambang pemeriksaan dari data validasi: {ambang:.4f}")
 
     if skor >= ambang:
-        st.warning("Pesanan ditandai untuk pemeriksaan manual.")
+        st.warning(
+            "**Prioritas pemeriksaan manual.** "
+            "Skor risiko pesanan ini mencapai atau melebihi ambang pemeriksaan. "
+            "Model menandai adanya risiko pembatalan, sehingga tim disarankan "
+            "memeriksa pesanan ini. Pesanan masih mungkin selesai."
+        )
     else:
-        st.info("Skor pesanan berada di bawah ambang pemeriksaan.")
+        st.info(
+            "**Di bawah ambang pemeriksaan.** "
+            "Skor risiko pesanan ini berada di bawah ambang, sehingga model "
+            "tidak memprioritaskannya untuk pemeriksaan manual. "
+            "Pesanan tetap dapat dibatalkan."
+        )
