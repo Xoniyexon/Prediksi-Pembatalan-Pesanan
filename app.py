@@ -8,6 +8,7 @@ from scipy.sparse import hstack
 
 st.set_page_config(page_title="Prediksi Pembatalan Pesanan")
 st.title("Prediksi Risiko Pembatalan Pesanan")
+st.caption("IS389 Data Analysis - Kelompok 2")
 st.write("Masukkan data satu pesanan untuk menentukan prioritas pemeriksaan.")
 
 path_model = Path(__file__).with_name("model_pembatalan.joblib")
